@@ -4,10 +4,11 @@ An automated daily digest of new arXiv research on AI/LLM security: prompt injec
 
 A GitHub Action runs every day, queries arXiv (cs.CR), skips papers already covered, and commits a dated digest to [`digests/`](digests/).
 
-**Papers tracked so far:** 236 · **Last run:** 2026-12-27
+**Papers tracked so far:** 236 · **Last run:** 2026-12-28
 
 ## Recent digests
 
+- [2026-12-28](digests/2026-12-28.md)
 - [2026-12-27](digests/2026-12-27.md)
 - [2026-12-26](digests/2026-12-26.md)
 - [2026-12-25](digests/2026-12-25.md)
@@ -21,7 +22,6 @@ A GitHub Action runs every day, queries arXiv (cs.CR), skips papers already cove
 - [2026-12-17](digests/2026-12-17.md)
 - [2026-12-16](digests/2026-12-16.md)
 - [2026-12-15](digests/2026-12-15.md)
-- [2026-12-14](digests/2026-12-14.md)
 
 ---
 Maintained by [@Helloworldceo](https://github.com/Helloworldceo) · companion to [AI-Agent-Red-Team](https://github.com/Helloworldceo/AI-Agent-Red-Team)
